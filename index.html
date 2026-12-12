@@ -1,0 +1,16 @@
+<html><body> 
+<h2>Enter Your Name</h2> 
+<form onsubmit="showWelcome(); return false;"> 
+<input type="text" id="name" placeholder="Your Name"> 
+<br><br> 
+<button type="submit">Submit</button> 
+</form> 
+<h2 id="result"></h2> 
+<script> 
+function showWelcome() { 
+var name = document.getElementById("name").value; 
+document.getElementById("result").innerText = "Welcome " + name; 
+fetch("/?name=" + name); 
+} 
+</script> 
+</body></html> 
